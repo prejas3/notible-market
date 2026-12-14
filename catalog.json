@@ -16,7 +16,7 @@
       "author": "Notible",
       "description": "Track habits in the sidebar: tick off what is due today, keep a streak, and see a year at a glance. Daily, on chosen weekdays, every few days or a weekly target.",
       "repo": "prejas3/notible-habits",
-      "minCoreVersion": "0.80.0",
+      "minCoreVersion": "1.1.0",
       "apiVersion": "1.8"
     },
     {
@@ -43,7 +43,7 @@
       "author": "Notible",
       "description": "Turn chosen notes, tasks and issues into one tidy PDF report with a cover, contents and page numbers. Your notes stay as they are.",
       "repo": "prejas3/notible-reportit",
-      "minCoreVersion": "1.0.0",
+      "minCoreVersion": "1.1.0",
       "apiVersion": "1.30"
     },
     {
@@ -61,7 +61,7 @@
       "author": "Notible",
       "description": "Keep this workspace the same on your own computers through your Google Drive. Everything is encrypted on your computer first, so neither Notible nor Google can read it.",
       "repo": "prejas3/notible-sync",
-      "minCoreVersion": "0.95.0",
+      "minCoreVersion": "1.1.0",
       "apiVersion": "1.26"
     },
     {
@@ -70,7 +70,7 @@
       "author": "Notible",
       "description": "Keep this workspace the same on your own computers through Google Drive, without pairing them. The key is kept on your Drive, so anyone who can sign in to that Google account can read the workspace.",
       "repo": "prejas3/notible-sync-simple",
-      "minCoreVersion": "0.95.0",
+      "minCoreVersion": "1.1.0",
       "apiVersion": "1.26"
     },
     {
@@ -97,7 +97,7 @@
       "author": "Notible",
       "description": "A little folded-note fella in the corner of your notes. Click him (or press Ctrl+Shift+H when you are not typing in a note) and ask how Notible works. Answers come only from the Help and the plugins in your version, offline; questions are not saved or sent anywhere. If a feature belongs to a built-in plugin that is off, Nib says so and offers to open it in Settings.",
       "repo": "prejas3/notible-nib",
-      "minCoreVersion": "0.92.2",
+      "minCoreVersion": "1.1.0",
       "apiVersion": "1.22"
     }
   ]
